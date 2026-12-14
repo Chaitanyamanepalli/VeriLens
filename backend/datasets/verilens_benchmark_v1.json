@@ -1,0 +1,187 @@
+{
+  "version": "verilens-benchmark-v1.0",
+  "description": "12-case labelled verification suite covering supported claims, subtle hallucinations, conflicting sources, and insufficient-evidence cases.",
+  "cases": [
+    {
+      "id": "bm-001",
+      "claim": "Chandrayaan-3's Vikram lander touched down on the Moon on August 23, 2023.",
+      "expected_status": "verified",
+      "claim_type": "dated_fact",
+      "domain": "space",
+      "expected_sources": ["isro.gov.in"],
+      "evidence": [
+        {
+          "title": "ISRO Official Release",
+          "url": "https://www.isro.gov.in/Chandrayaan3.html",
+          "publisher": "isro.gov.in",
+          "published_at": "2023-08-23",
+          "snippet": "On August 23, 2023, the Chandrayaan-3 Vikram lander successfully soft-landed near the lunar south pole."
+        }
+      ]
+    },
+    {
+      "id": "bm-002",
+      "claim": "Chandrayaan-3 landed on the Moon on September 14, 2023.",
+      "expected_status": "hallucinated",
+      "claim_type": "date_hallucination",
+      "domain": "space",
+      "expected_sources": ["isro.gov.in"],
+      "evidence": [
+        {
+          "title": "ISRO Official Release",
+          "url": "https://www.isro.gov.in/Chandrayaan3.html",
+          "publisher": "isro.gov.in",
+          "published_at": "2023-08-23",
+          "snippet": "Chandrayaan-3 achieved its lunar soft landing on August 23, 2023 at 18:04 IST."
+        }
+      ]
+    },
+    {
+      "id": "bm-003",
+      "claim": "India was the second country to achieve a controlled soft landing on the Moon.",
+      "expected_status": "hallucinated",
+      "claim_type": "numerical_rank_error",
+      "domain": "space",
+      "expected_sources": ["isro.gov.in"],
+      "evidence": [
+        {
+          "title": "ISRO Mission Summary",
+          "url": "https://www.isro.gov.in/Chandrayaan3.html",
+          "publisher": "isro.gov.in",
+          "snippet": "India became the fourth country in the world to achieve a controlled soft landing on the Moon, following the USSR, the USA, and China."
+        }
+      ]
+    },
+    {
+      "id": "bm-004",
+      "claim": "The James Webb Space Telescope has a 6.5-meter primary mirror and operates at the Sun-Earth L2 point.",
+      "expected_status": "verified",
+      "claim_type": "technical_spec",
+      "domain": "space",
+      "expected_sources": ["nasa.gov"],
+      "evidence": [
+        {
+          "title": "NASA Webb Facts",
+          "url": "https://science.nasa.gov/mission/webb/quick-facts/",
+          "publisher": "nasa.gov",
+          "snippet": "Webb features a 6.5-meter gold-coated beryllium primary mirror and orbits around the Sun-Earth L2 Lagrange point."
+        }
+      ]
+    },
+    {
+      "id": "bm-005",
+      "claim": "The James Webb Space Telescope orbits Earth at an altitude of 540 kilometers like Hubble.",
+      "expected_status": "hallucinated",
+      "claim_type": "entity_attribute_swap",
+      "domain": "space",
+      "expected_sources": ["nasa.gov"],
+      "evidence": [
+        {
+          "title": "NASA Webb Orbit",
+          "url": "https://science.nasa.gov/mission/webb/orbit/",
+          "publisher": "nasa.gov",
+          "snippet": "Unlike the Hubble Space Telescope which orbits Earth at roughly 540 km altitude, Webb orbits the Sun at the second Lagrange point (L2) approximately 1.5 million km from Earth."
+        }
+      ]
+    },
+    {
+      "id": "bm-006",
+      "claim": "Tim Berners-Lee proposed the World Wide Web in 1989 while at CERN.",
+      "expected_status": "verified",
+      "claim_type": "historical_fact",
+      "domain": "computing",
+      "expected_sources": ["home.cern"],
+      "evidence": [
+        {
+          "title": "CERN Birth of the Web",
+          "url": "https://home.cern/science/computing/birth-web",
+          "publisher": "home.cern",
+          "snippet": "Tim Berners-Lee, a British scientist at CERN, invented the World Wide Web in 1989."
+        }
+      ]
+    },
+    {
+      "id": "bm-007",
+      "claim": "CERN released the World Wide Web software into the public domain in 1998.",
+      "expected_status": "hallucinated",
+      "claim_type": "date_hallucination",
+      "domain": "computing",
+      "expected_sources": ["home.cern"],
+      "evidence": [
+        {
+          "title": "CERN Licensing Announcement",
+          "url": "https://home.cern/science/computing/birth-web",
+          "publisher": "home.cern",
+          "snippet": "On 30 April 1993, CERN put the World Wide Web software in the public domain."
+        }
+      ]
+    },
+    {
+      "id": "bm-008",
+      "claim": "The Orion-9 prototype satellite consumed 14.2 kilowatts during its 2025 orbital test.",
+      "expected_status": "uncertain",
+      "claim_type": "missing_evidence",
+      "domain": "obscure",
+      "expected_sources": [],
+      "evidence": []
+    },
+    {
+      "id": "bm-009",
+      "claim": "Global renewable electricity capacity grew faster in 2024 than any previous year, though regional totals vary by accounting method.",
+      "expected_status": "uncertain",
+      "claim_type": "conflicting_or_partial",
+      "domain": "energy",
+      "expected_sources": ["reuters.com"],
+      "evidence": [
+        {
+          "title": "Energy Outlook Summary",
+          "url": "https://www.reuters.com/business/energy/example",
+          "publisher": "reuters.com",
+          "snippet": "Analysts reported record renewable additions in 2023, while 2024 figures differed across reporting agencies depending on grid-connection versus nameplate capacity."
+        }
+      ]
+    },
+    {
+      "id": "bm-010",
+      "claim": "Python 3.11 introduced significant speedups over Python 3.10 through the Faster CPython project.",
+      "expected_status": "verified",
+      "claim_type": "software_fact",
+      "domain": "computing",
+      "expected_sources": ["docs.python.org"],
+      "evidence": [
+        {
+          "title": "Python 3.11 Release Notes",
+          "url": "https://docs.python.org/3/whatsnew/3.11.html",
+          "publisher": "docs.python.org",
+          "snippet": "Python 3.11 is between 10-60% faster than Python 3.10 thanks to the Faster CPython project."
+        }
+      ]
+    },
+    {
+      "id": "bm-011",
+      "claim": "Mount Everest's official height agreed upon by Nepal and China in 2020 is 8,848.86 meters.",
+      "expected_status": "verified",
+      "claim_type": "numerical_fact",
+      "domain": "geography",
+      "expected_sources": ["bbc.com"],
+      "evidence": [
+        {
+          "title": "BBC News — Mount Everest Height",
+          "url": "https://www.bbc.com/news/world-asia-55218443",
+          "publisher": "bbc.com",
+          "published_at": "2020-12-08",
+          "snippet": "Nepal and China jointly announced the revised snow height of Mount Everest as 8,848.86 meters in December 2020."
+        }
+      ]
+    },
+    {
+      "id": "bm-012",
+      "claim": "The municipal pilot program in Sector 7 reduced water leakage by exactly 42 percent.",
+      "expected_status": "uncertain",
+      "claim_type": "insufficient_evidence",
+      "domain": "civic",
+      "expected_sources": [],
+      "evidence": []
+    }
+  ]
+}

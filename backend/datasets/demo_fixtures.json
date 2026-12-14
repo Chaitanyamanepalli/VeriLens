@@ -1,0 +1,65 @@
+{
+  "version": "1.0.0",
+  "presets": [
+    {
+      "id": "chandrayaan-3",
+      "title": "Chandrayaan-3 Lunar Landing",
+      "prompt": "Did Chandrayaan-3 successfully land on the Moon? What was its significance?",
+      "description": "Tests dates, country ranking, south pole water-ice significance, and cost qualifiers."
+    },
+    {
+      "id": "jwst-specs",
+      "title": "Space Mission Specifications",
+      "prompt": "What are the key specifications, launch date, and orbit of the James Webb Space Telescope?",
+      "description": "Tests exact launch dates, mirror dimensions, and Lagrange orbit numbers."
+    },
+    {
+      "id": "historical-timeline",
+      "title": "Historical Event Overview",
+      "prompt": "When was the World Wide Web invented, who proposed it, and when did CERN release it into the public domain?",
+      "description": "Tests sequence of events, attribution, and subtle date/scope distinctions."
+    }
+  ],
+  "evidence_pool": [
+    {
+      "keywords": "chandrayaan-3 lunar south pole august 23 2023 vikram lander isro",
+      "title": "ISRO — Chandrayaan-3 Mission Official Overview",
+      "url": "https://www.isro.gov.in/Chandrayaan3_Details.html",
+      "publisher": "isro.gov.in",
+      "published_at": "2023-08-23",
+      "snippet": "Chandrayaan-3's Vikram lander successfully performed a soft landing near the Moon's south polar region on August 23, 2023, making India the fourth country to achieve a controlled lunar soft landing after the USSR, the USA, and China, and the first to land near the lunar south pole."
+    },
+    {
+      "keywords": "chandrayaan-3 fourth country soft landing water ice south pole",
+      "title": "The Hindu — Chandrayaan-3 Touchdown & Scientific Goals",
+      "url": "https://www.thehindu.com/sci-tech/science/chandrayaan-3-moon-landing/article67227000.ece",
+      "publisher": "thehindu.com",
+      "published_at": "2023-08-24",
+      "snippet": "India became the fourth nation to achieve a soft landing on the Moon. Scientists highlighted the lunar south pole as a region of high scientific interest due to permanently shadowed craters that may harbour water ice."
+    },
+    {
+      "keywords": "chandrayaan-3 budget cost 615 crore low cost isro",
+      "title": "BBC News — Chandrayaan-3 Mission Cost & Engineering",
+      "url": "https://www.bbc.com/news/world-asia-india-66594520",
+      "publisher": "bbc.com",
+      "published_at": "2023-08-23",
+      "snippet": "ISRO reported an approved mission budget of approximately 615 crore rupees (around $75 million) for Chandrayaan-3, though analysts note comparisons of 'low cost' depend on whether prior Chandrayaan-2 orbiter infrastructure and local labour parity are included."
+    },
+    {
+      "keywords": "james webb space telescope jwst launch december 25 2021 ariane 5 l2 mirror 6.5",
+      "title": "NASA — James Webb Space Telescope Quick Facts",
+      "url": "https://science.nasa.gov/mission/webb/quick-facts/",
+      "publisher": "nasa.gov",
+      "published_at": "2024-01-15",
+      "snippet": "The James Webb Space Telescope launched on December 25, 2021 aboard an Ariane 5 rocket from Kourou, French Guiana. Its segmented primary mirror measures 6.5 meters across, and it orbits the Sun-Earth second Lagrange point (L2) roughly 1.5 million kilometers from Earth."
+    },
+    {
+      "keywords": "world wide web tim berners-lee cern 1989 1993 public domain",
+      "title": "CERN — The Birth of the Web",
+      "url": "https://home.cern/science/computing/birth-web",
+      "publisher": "home.cern",
+      "published_at": "2023-04-30",
+      "snippet": "Tim Berners-Lee wrote the initial proposal for the World Wide Web in March 1989 while working at CERN. On April 30, 1993, CERN officially placed the World Wide Web software in the public domain."
+    }
+  ]
+}

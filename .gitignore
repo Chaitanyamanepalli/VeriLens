@@ -1,0 +1,36 @@
+# Environment & Secrets
+.env
+backend/.env
+frontend/.env
+*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Database & Local Uploads
+*.db
+*.sqlite
+*.sqlite3
+backend/data/
+backend/uploads/
+backend/avatars/
+*.jwt_dev_secret
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/build/
+.vite/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
